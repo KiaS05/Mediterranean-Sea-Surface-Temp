@@ -50,7 +50,7 @@ Mediterranean-Sea-Surface-Temp/
 ## How to Run Locally
 1. Clone the repository and navigate into the folder:
    ```bash
-   git clone https://github.com/KiaS05/Mediterranean-Sea-Surface-Temp
+   git clone https://github.com/KiaS05/Mediterranean-Sea-Surface-Temp.git
    cd Mediterranean-Sea-Surface-Temp
    ```
 2. Create and activate a virtual environment:
