@@ -24,12 +24,12 @@ A Python data analysis project exploring long-term sea surface temperature trend
 ### 1. Annual SST Anomalies (1982–2026)
 Diverging bar chart comparing annual mean anomalies against the 1991–2020 baseline, overlaid with a linear trend line calculated via `np.polyfit`.
 
-![Mediterranean Annual SST Anomalies](images/annual_anomalies.png)
+![Mediterranean Annual SST Anomalies](Images/annual_anomalies.png)
 
 ### 2. 2023 Marine Heatwave Zoom-In (Official 5+ Day Events)
 Daily 2023 SST compared against the 1991–2020 seasonal mean and 90th-percentile threshold, shading only sustained 5+ day marine heatwave events.
 
-![2023 Mediterranean Marine Heatwave](images/mhw_2023.png)
+![2023 Mediterranean Marine Heatwave](Images/mhw_2023.png)
 
 ## Tech Stack & Core Skills Demonstrated
 * **NumPy:** Vectorized math, linear trend fitting (`np.polyfit`), conditional flagging (`np.where`), and synthetic seasonal/noise modeling.
@@ -39,7 +39,7 @@ Daily 2023 SST compared against the 1991–2020 seasonal mean and 90th-percentil
 ## Project Structure
 ```text
 Mediterranean-Sea-Surface-Temp/
-├── images/
+├── Images/
 │   ├── annual_anomalies.png
 │   └── mhw_2023.png
 ├── mediterranean_sst.csv
